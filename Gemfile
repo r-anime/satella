@@ -20,4 +20,5 @@ gem "httparty", "~> 0.25.1"
 gem "nokogiri", "~> 1.19"
 gem "iso8601", "~> 0.13.0"
 
+gem "google-apis-sheets_v4", ">= 0.53.0"
 gem "google-apis-youtube_v3", "~> 0.75.0"

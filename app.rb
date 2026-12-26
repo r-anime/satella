@@ -15,6 +15,7 @@ require_relative './src/services/placeholder_service'
 require_relative './src/services/rabbit_service'
 require_relative './src/services/reddit_service'
 require_relative './src/services/toolbox_service'
+require_relative './src/services/google_sheets_service'
 require_relative './src/services/youtube_service'
 require_relative './src/db'
 require_relative './src/rules_config'
@@ -33,9 +34,10 @@ def main
 
   placeholder_service = PlaceholderService.new
   toolbox_service = ToolboxService.new(reddit:, discord:)
+  google_sheets_service = GoogleSheetsService.new(ENV['GOOGLE_SHEETS_API_TOKEN'])
   youtube_service = YouTubeService.new(ENV['YOUTUBE_API_TOKEN'])
 
-  rules_config = RulesConfig.new(reddit:, discord:, placeholder_service:, toolbox_service:, youtube_service:)
+  rules_config = RulesConfig.new(reddit:, discord:, placeholder_service:, toolbox_service:, google_sheets_service:, youtube_service:)
   reddit.rules_config = rules_config
 
   toolbox_service.fetch_toolbox!
