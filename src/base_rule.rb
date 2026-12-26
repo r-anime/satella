@@ -5,15 +5,16 @@ require_relative './rule_result'
 # it should have a list of auto mod fields to ignore.
 class BaseRule
   attr_reader :reddit, :discord
-  attr_accessor :config, :rules_config, :placeholder_service, :toolbox_service, :youtube_service
+  attr_accessor :config, :rules_config, :placeholder_service, :toolbox_service, :google_sheets_service, :youtube_service
 
-  def initialize(config:, reddit:, discord:, rules_config:, placeholder_service:, toolbox_service:, youtube_service:)
+  def initialize(config:, reddit:, discord:, rules_config:, placeholder_service:, toolbox_service:, google_sheets_service:, youtube_service:)
     @config = config
     @reddit = reddit
     @discord = discord
     @rules_config = rules_config
     @placeholder_service = placeholder_service
     @toolbox_service = toolbox_service
+    @google_sheets_service = google_sheets_service
     @youtube_service = youtube_service
   end
 

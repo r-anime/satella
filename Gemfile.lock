@@ -76,6 +76,8 @@ GEM
       multi_json (~> 1.21, >= 1.21.2)
       representable (~> 3.3, >= 3.3.1)
       retriable (>= 3.1, < 6.0)
+    google-apis-sheets_v4 (0.53.0)
+      google-apis-core (>= 0.15.0, < 2.a)
     google-apis-youtube_v3 (0.75.0)
       google-apis-core (>= 0.15.0, < 2.a)
     google-cloud-env (2.4.3)
@@ -207,6 +209,7 @@ DEPENDENCIES
   activesupport (~> 8.1)
   bunny (~> 3.6)
   dotenv (~> 3.2)
+  google-apis-sheets_v4 (>= 0.53.0)
   google-apis-youtube_v3 (~> 0.75.0)
   httparty (~> 0.25.1)
   iso8601 (~> 0.13.0)
@@ -250,6 +253,7 @@ CHECKSUMS
   ffi (1.17.3-x86_64-linux-musl) sha256=086b221c3a68320b7564066f46fed23449a44f7a1935f1fe5a245bd89d9aea56
   ffi-compiler (1.3.2) sha256=a94f3d81d12caf5c5d4ecf13980a70d0aeaa72268f3b9cc13358bcc6509184a0
   google-apis-core (1.4.7) sha256=e9bb25a81ec8142ffeb7dc68300e90e66bf1b247dee8f75eb37aae10d971056b
+  google-apis-sheets_v4 (0.53.0) sha256=fac39d7ee5c33b520afe07243a353378af0b249d2551f039c9b59686ff87a527
   google-apis-youtube_v3 (0.75.0) sha256=03eb4e881d36df857450e810779f8c6718f983cfc4948d13d336c0f8119254e4
   google-cloud-env (2.4.3) sha256=e135d0701a6c9b8622e966a2ac98c55907819ef7be5196aa192e1836bf2d699a
   google-logging-utils (0.2.2) sha256=ad2436ef22e918e2b1c3ad2bbaf5949f42f5389d49fd37e41b43bbdd3068e27c

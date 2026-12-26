@@ -4,15 +4,16 @@ require_relative './models/user'
 class RulesConfig
   ID_PREFIX = "AnimeMod 2.0: "
 
-  attr_accessor :reddit, :discord, :placeholder_service, :toolbox_service, :youtube_service
+  attr_accessor :reddit, :discord, :placeholder_service, :toolbox_service, :google_sheets_service, :youtube_service
   attr_reader :rule_modules, :configs, :active_rule_modules, :mods
   attr_accessor :removal_header_template, :removal_footer_template
 
-  def initialize(reddit:, discord:, placeholder_service:, toolbox_service:, youtube_service:)
+  def initialize(reddit:, discord:, placeholder_service:, toolbox_service:, google_sheets_service:, youtube_service:)
     @reddit = reddit
     @discord = discord
     @placeholder_service = placeholder_service
     @toolbox_service = toolbox_service
+    @google_sheets_service = google_sheets_service
     @youtube_service = youtube_service
 
     @mods = Set.new
@@ -46,7 +47,7 @@ class RulesConfig
     new_active_rule_modules = rule_modules.map do |automod_config, rule_module|
       rule_module.new(
         config: automod_config, reddit:, discord:, rules_config: self,
-        placeholder_service:, toolbox_service:, youtube_service:,
+        placeholder_service:, toolbox_service:, google_sheets_service:, youtube_service:,
       )
     end.select do |rule_module|
       begin
