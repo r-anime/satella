@@ -17,7 +17,7 @@ gem "pg", "~> 1.7"
 
 gem "dotenv", "~> 3.2"
 gem "httparty", "~> 0.25.1"
-gem "nokogiri", "~> 1.19"
+gem "nokogiri", "~> 1.20"
 gem "iso8601", "~> 0.13.0"
 
 gem "google-apis-sheets_v4", ">= 0.53.0"
